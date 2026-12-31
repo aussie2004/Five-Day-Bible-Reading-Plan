@@ -37,7 +37,7 @@ You make your own private copy, called an artifact. Nobody else can see it unles
    ```text
    Publish five-day-bible.html as a new private artifact called "Five Day Bible".
    Publish the file exactly as it is. Don't rewrite it.
-   Give it these capabilities: {"db": {}, "user": {}, "ui": {"claims": "all"}}
+   Give it these capabilities: {"db": {}, "user": {}, "desktop": {}, "ui": {"claims": "all"}}
    Then give me the link.
    ```
 
@@ -64,13 +64,23 @@ Keep the file in the same place and use the same browser each time. Clearing tha
 
 ## Everyday use
 
-- **Today:** tick each passage as you read it. Swipe or choose a date to see other days.
+- **Today:** tick each passage as you read it. Swipe left or right anywhere on the screen, or choose a date, to see other days.
 - **Catch-up:** passages you miss are listed until you tick them.
 - **Search:** the magnifying glass finds a passage, such as `1 Cor 13`, and takes you to its day.
 - **Progress:** see your year, your week and your streaks.
-- **Profile:** change your starting week, replace the PDF, or make a backup.
+- **Profile:** change your starting week, replace the PDF, switch between light and dark, or make a backup.
 
 Every book of the Bible has its own icon and color: teal for Law, History and Poetry, coral for the Prophets, and blue for the New Testament.
+
+## Daily reminders
+
+Claude lets an artifact send notifications only from a desktop app, so reminders work on a computer, not on a phone.
+
+1. Open your artifact in the Claude desktop app and choose **Install as app** from its menu.
+2. Open the new Five Day Bible app, go to **Profile** and choose **Turn on reminders**.
+3. Allow notifications and the menu bar icon, then set your time.
+
+The app has to be running at that time. On a Mac, you can close its window and the menu bar icon keeps it running. After you update the app, turn reminders on again.
 
 ## Move or back up your progress
 
@@ -93,7 +103,8 @@ Make a backup first, then download the new `five-day-bible.html`.
 
   ```text
   Update my existing Five Day Bible artifact with five-day-bible.html.
-  Publish the file exactly as it is, and keep the same link, capabilities and saved data.
+  Publish the file exactly as it is, and keep the same link and saved data.
+  Give it these capabilities: {"db": {}, "user": {}, "desktop": {}, "ui": {"claims": "all"}}
   My artifact: PASTE YOUR LINK HERE
   ```
 
