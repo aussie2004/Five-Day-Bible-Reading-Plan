@@ -5,14 +5,14 @@ A simple checklist for the [Five Day Bible Reading Schedule](https://www.fiveday
 It is one file. Run it inside your own Claude account, or open it in a browser without Claude.
 
 <p>
-  <img src="images/add-plan.jpg" width="240" alt="Adding the schedule PDF, with the 2027 plan found">
-  <img src="images/today.jpg" width="240" alt="A day's readings with two of three ticked off">
-  <img src="images/progress.jpg" width="240" alt="Year and week progress with reading streaks">
+  <img src="images/add-plan.jpg" width="32%" alt="Adding the schedule PDF, with the 2027 plan found">
+  <img src="images/today.jpg" width="32%" alt="A day's readings with two of three ticked off">
+  <img src="images/progress.jpg" width="32%" alt="Year and week progress with reading streaks">
 </p>
 
 ## What you need
 
-- **The app:** [five-day-bible.html](five-day-bible.html). Open that link and click the **Download raw file** button (the down arrow above the code).
+- **The app:** [five-day-bible.html](five-day-bible.html). Open that link and click the **Download raw file** button (the down arrow). GitHub says the file is too big to show; that's normal.
 - **The plan:** the free schedule PDF from [fivedaybiblereading.com](https://www.fivedaybiblereading.com/five-day-bible-reading-schedule/). Standard and large print both work. Other reading plans don't.
 
 The readings aren't included here, so you need the PDF.
